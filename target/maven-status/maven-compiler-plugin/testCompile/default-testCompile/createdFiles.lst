@@ -1,0 +1,6 @@
+Pages/NavigationPage.class
+Pages/BasePage.class
+Tests/LoginTest.class
+Pages/WaitConfig.class
+Pages/LoginPage.class
+Tests/AbstractBaseTests/TestBase.class

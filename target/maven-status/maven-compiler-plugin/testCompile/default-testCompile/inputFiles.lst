@@ -1,0 +1,6 @@
+/home/wrydane/.workspace/aws-device-farm-appium-cucumber-tests-for-sample-app/src/test/java/Pages/BasePage.java
+/home/wrydane/.workspace/aws-device-farm-appium-cucumber-tests-for-sample-app/src/test/java/Pages/LoginPage.java
+/home/wrydane/.workspace/aws-device-farm-appium-cucumber-tests-for-sample-app/src/test/java/Pages/NavigationPage.java
+/home/wrydane/.workspace/aws-device-farm-appium-cucumber-tests-for-sample-app/src/test/java/Pages/WaitConfig.java
+/home/wrydane/.workspace/aws-device-farm-appium-cucumber-tests-for-sample-app/src/test/java/Tests/AbstractBaseTests/TestBase.java
+/home/wrydane/.workspace/aws-device-farm-appium-cucumber-tests-for-sample-app/src/test/java/Tests/LoginTest.java
